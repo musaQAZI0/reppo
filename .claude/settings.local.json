@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run build:*)",
+      "Bash(npx prettier:*)",
+      "Bash(node:*)",
+      "Bash(npx babel:*)",
+      "Bash(npx eslint:*)",
+      "Bash(find:*)",
+      "Bash(npx react-scripts build:*)",
+      "Bash(ESLINT_NO_DEV_ERRORS=true npm run build)",
+      "Bash(set CI=false)",
+      "Bash(for file in \"C:\\Users\\LENOVO\\Desktop\\New folder\\medical-website\\src\\components\"/*.js)",
+      "Bash(do echo \"Checking $file\")",
+      "Bash(grep:*)",
+      "Bash(done)",
+      "Bash(npm install)",
+      "Bash(CI=false npm run build)",
+      "Bash(rm:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
